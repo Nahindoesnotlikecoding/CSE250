@@ -5,6 +5,6 @@
 <p>Course Name: Circuits and Electronics [CSE250] </p>
 <p>Semester: Spring 2025</p>
 <p>Course instructor: Shomen Kundu [SDU]</p>
-<p>Lab Faculty:Tarvir Anjum Aditto [TAV] & Sumaiya Akter [SMY]</p>
+<p>Lab Faculty: Tarvir Anjum Aditto [TAV] & Sumaiya Akter [SMY]</p>
 
 
